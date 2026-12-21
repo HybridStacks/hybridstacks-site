@@ -9,7 +9,8 @@
     founder: { "@type": "Person", name: "Tariq Mahmood" },
     sameAs: [
       "https://github.com/HybridStack",
-      "https://x.com/hybrid_stack",
+      "https://x.com/HybridStacks",
+      "https://www.youtube.com/@HybridStacks",
       "https://www.linkedin.com/in/chtariq"
     ]
   };

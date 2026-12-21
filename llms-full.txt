@@ -10,7 +10,8 @@
 - Website: https://hybridstack.dpdns.org
 - Contact: hello@hybridstack.dpdns.org
 - GitHub: https://github.com/HybridStack
-- X: https://x.com/hybrid_stack
+- X: https://x.com/HybridStacks
+- YouTube: https://www.youtube.com/@HybridStacks
 - LinkedIn: https://www.linkedin.com/in/chtariq
 
 ## About
