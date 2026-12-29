@@ -29,4 +29,4 @@
 - [Contact Form](https://hybridstack.dpdns.org/#contact)
 - [Email](mailto:hello@hybridstack.dpdns.org)
 - [Privacy Policy](https://hybridstack.dpdns.org/privacy/)
-- [GitHub](https://github.com/HybridStack)
+- [GitHub](https://github.com/HybridStacks)

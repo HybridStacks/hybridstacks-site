@@ -23,7 +23,7 @@ Do **not** try to create `assets` as a new file named `assets/css/style.css`. It
 
 Go to: <https://github.com/new>
 
-Sign in as **HybridStack** (or your own account — but be consistent, because Cloudflare will ask for permission on that account later).
+Sign in as **HybridStacks** (or your own account — but be consistent, because Cloudflare will ask for permission on that account later).
 
 ## Step 2 — Name the repository
 
@@ -48,7 +48,7 @@ Find the link near the middle that says:
 
 > **uploading an existing file**
 
-Click it. (Or go directly to `https://github.com/HYBRIDSTACK/hybridstack-site/upload/main` — replace `HYBRIDSTACK` with your username.)
+Click it. (Or go directly to `https://github.com/HYBRIDSTACKS/hybridstack-site/upload/main` — replace `HYBRIDSTACKS` with your username.)
 
 ## Step 4 — Open File Explorer next to your browser
 

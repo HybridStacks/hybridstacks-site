@@ -8,7 +8,7 @@
     email: "hello@hybridstack.dpdns.org",
     founder: { "@type": "Person", name: "Tariq Mahmood" },
     sameAs: [
-      "https://github.com/HybridStack",
+      "https://github.com/HybridStacks",
       "https://x.com/HybridStacks",
       "https://www.youtube.com/@HybridStacks",
       "https://www.linkedin.com/in/chtariq"

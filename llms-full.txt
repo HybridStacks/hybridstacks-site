@@ -9,7 +9,7 @@
 - Founder: Tariq Mahmood
 - Website: https://hybridstack.dpdns.org
 - Contact: hello@hybridstack.dpdns.org
-- GitHub: https://github.com/HybridStack
+- GitHub: https://github.com/HybridStacks
 - X: https://x.com/HybridStacks
 - YouTube: https://www.youtube.com/@HybridStacks
 - LinkedIn: https://www.linkedin.com/in/chtariq

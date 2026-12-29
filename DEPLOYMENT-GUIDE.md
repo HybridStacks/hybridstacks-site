@@ -12,7 +12,7 @@ Each part is independent: **Part A** gets the code online, **Part B** serves it,
 | Site folder | `<project-folder>/hybridstack-site` |
 | Domain | `hybridstack.dpdns.org` |
 | Domain DNS | Already on Cloudflare ✅ |
-| GitHub account | `HybridStack` (from your existing repo) |
+| GitHub account | `HybridStacks` (from your existing repo) |
 
 **Already done for you:** the folder is a standalone git repo with one commit on the `main` branch, containing all 16 site files plus `.gitignore`, `_headers` and `_redirects`.
 
@@ -69,10 +69,10 @@ If that succeeds, **skip to Part B** — A4 and A5 are already done.
 
 ## A4. Connect the local repo to GitHub
 
-Replace `HybridStack` if your username differs:
+Replace `HybridStacks` if your username differs:
 
 ```bash
-git remote add origin https://github.com/HybridStack/hybridstack-site.git
+git remote add origin https://github.com/HybridStacks/hybridstack-site.git
 git remote -v
 ```
 
@@ -80,7 +80,7 @@ The second command should show `origin` twice (fetch and push).
 
 > If it says `remote origin already exists`, your folder was previously linked elsewhere. Fix with:
 > ```bash
-> git remote set-url origin https://github.com/HybridStack/hybridstack-site.git
+> git remote set-url origin https://github.com/HybridStacks/hybridstack-site.git
 > ```
 
 ## A5. Push
@@ -293,7 +293,7 @@ cd "<project-folder>/hybridstack-site"
 
 # One-time setup (already done)
 git init
-git remote add origin https://github.com/HybridStack/hybridstack-site.git
+git remote add origin https://github.com/HybridStacks/hybridstack-site.git
 git branch -M main
 
 # Publish a change
