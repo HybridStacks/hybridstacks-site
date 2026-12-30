@@ -1,7 +1,7 @@
 {
   "mcp_version": "2025-06-18",
   "name": "hybridstack-mcp",
-  "description": "Official Model Context Protocol endpoint for the Hybrid Stack studio profile, services, and case studies.",
+  "description": "Official Model Context Protocol endpoint for the Hybrid Stacks studio profile, services, and case studies.",
   "transport": {
     "type": "streamable-http",
     "url": "https://hybridstack.dpdns.org/mcp"

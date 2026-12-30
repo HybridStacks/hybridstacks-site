@@ -1,4 +1,4 @@
-# Uploading Hybrid Stack to GitHub — Browser Only
+# Uploading Hybrid Stacks to GitHub — Browser Only
 
 No terminal, no Git commands. Everything below happens in your web browser.
 
@@ -30,7 +30,7 @@ Sign in as **HybridStacks** (or your own account — but be consistent, because 
 | Field | Enter exactly this |
 |---|---|
 | **Repository name** | `hybridstack-site` |
-| **Description** | *Optional — e.g. "Brand site for Hybrid Stack"* |
+| **Description** | *Optional — e.g. "Brand site for Hybrid Stacks"* |
 | **Visibility** | **Public** ← required for free Cloudflare Pages |
 | **Add a README file** | **Leave unticked** |
 | **Add .gitignore** | **Leave as "None"** |
@@ -120,7 +120,7 @@ Scroll down to **Commit changes**.
 
 | Field | Enter |
 |---|---|
-| Commit message | `Initial commit: Hybrid Stack brand site (PWA-ready)` |
+| Commit message | `Initial commit: Hybrid Stacks brand site (PWA-ready)` |
 | Extended description | *leave empty* |
 | Commit directly to the `main` branch | **selected** (default) |
 

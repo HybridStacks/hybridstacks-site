@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Live SEO + brand consistency gate for the Hybrid Stack site.
+ * Live SEO + brand consistency gate for the Hybrid Stacks site.
  *
  * Zero dependencies (Node 20+ global fetch). Verifies the deployed site, not
  * the repo, so it catches drift that a local build cannot:
@@ -9,7 +9,7 @@
  *   - every URL in the sitemap returns 200
  *   - exactly one <h1> per page, no href="#" placeholders, no "to be added"
  *   - <title>, canonical, meta description, Open Graph basics present
- *   - one brand string: visible text says "Hybrid Stack", never "HybridStack"
+ *   - one brand string: visible text says "Hybrid Stacks", never "HybridStack"
  *
  * Usage:
  *   node scripts/verify-seo.mjs                      # checks production
@@ -140,7 +140,7 @@ for (const path of PAGES) {
     record(!/noindex/i.test(robots), `${path} is indexable (no meta noindex)`, robots || "no robots meta");
 
     const ogSite = attr(body, /<meta[^>]+property=["']og:site_name["'][^>]*content=["']([^"']+)["']/i);
-    record(ogSite === "Hybrid Stack", `${path} og:site_name is "Hybrid Stack"`, ogSite || "missing");
+    record(ogSite === "Hybrid Stacks", `${path} og:site_name is "Hybrid Stacks"`, ogSite || "missing");
 
     const ogTitle = attr(body, /<meta[^>]+property=["']og:title["'][^>]*content=["']([^"']+)["']/i);
     record(!!ogTitle, `${path} has og:title`, ogTitle);
@@ -149,7 +149,7 @@ for (const path of PAGES) {
     record(!!lang, `${path} declares <html lang>`, lang || "missing");
 
     const text = visibleText(body);
-    const hasBrand = /\bHybrid Stack\b/.test(text);
+    const hasBrand = /\bHybrid Stacks\b/.test(text);
     // URLs and @handles legitimately use the unspaced form (github.com/HybridStack,
     // @HybridStack) — strip them before looking for the split brand string.
     const brandText = text
@@ -157,7 +157,7 @@ for (const path of PAGES) {
       .replace(/\bgithub\.com\/\S+/gi, " ")
       .replace(/@HybridStack\b/g, " ");
     const badBrand = /\bHybridStack\b/.test(brandText);
-    record(hasBrand, `${path} visible text contains "Hybrid Stack"`);
+    record(hasBrand, `${path} visible text contains "Hybrid Stacks"`);
     record(!badBrand, `${path} visible text has no split "HybridStack"`, badBrand ? "found HybridStack in text" : "");
 
     // The wordmark is markup-split ("Hybrid<span>Stack</span>"), which
@@ -165,11 +165,11 @@ for (const path of PAGES) {
     // tags stripped and NO space inserted, so a missing space is caught.
     const wordmarks = [...body.matchAll(/<span[^>]*class=["'][^"']*\bbrand-name\b[^"']*["'][^>]*>([\s\S]*?)<\/span>\s*<\/span>/gi)]
       .map((m) => m[1].replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim());
-    const badWordmarks = wordmarks.filter((w) => w !== "Hybrid Stack");
-    record(wordmarks.length > 0, `${path} renders the "Hybrid Stack" wordmark`, `${wordmarks.length} wordmark(s)`);
+    const badWordmarks = wordmarks.filter((w) => w !== "Hybrid Stacks");
+    record(wordmarks.length > 0, `${path} renders the "Hybrid Stacks" wordmark`, `${wordmarks.length} wordmark(s)`);
     record(
       badWordmarks.length === 0,
-      `${path} wordmark text is exactly "Hybrid Stack"`,
+      `${path} wordmark text is exactly "Hybrid Stacks"`,
       badWordmarks.length ? `found: ${[...new Set(badWordmarks)].join(", ")}` : "",
     );
   } catch (err) {

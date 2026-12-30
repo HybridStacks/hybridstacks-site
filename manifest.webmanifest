@@ -1,6 +1,6 @@
 {
-  "name": "Hybrid Stack — Product engineering studio",
-  "short_name": "Hybrid Stack",
+  "name": "Hybrid Stacks — Product engineering studio",
+  "short_name": "Hybrid Stacks",
   "description": "Product engineering studio for web apps, PWAs and desktop tools.",
   "id": "/",
   "start_url": "/",
@@ -44,7 +44,7 @@
       "name": "About",
       "short_name": "About",
       "url": "/#about",
-      "description": "Who builds Hybrid Stack and how"
+      "description": "Who builds Hybrid Stacks and how"
     },
     {
       "name": "Growth tools",

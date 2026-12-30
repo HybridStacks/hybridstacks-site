@@ -15,8 +15,8 @@ npm run verify:seo   # live gate: robots, sitemap, h1, canonical, OG, single bra
 - `scripts/verify-seo.mjs` — fetches the deployed site (`SITE_BASE` or first CLI arg, default
   `https://hybridstack.dpdns.org`) and asserts: `robots.txt` 200 + sitemap line, `sitemap.xml` 200 +
   every listed URL 200, one `<h1>`, zero placeholders, one `<title>`, self-referencing canonical,
-  meta description, indexable robots meta, `og:site_name = "Hybrid Stack"`, `<html lang>`, and that
-  visible text contains "Hybrid Stack" and never "HybridStack".
+  meta description, indexable robots meta, `og:site_name = "Hybrid Stacks"`, `<html lang>`, and that
+  visible text contains "Hybrid Stacks" and never "HybridStack".
 - `.github/workflows/quality.yml` — `static` job on push/PR, `live` job on PR, weekly schedule and
   manual dispatch. No `sleep`-and-hope deploy race.
 - `package.json` — real JSON (no `//` comments). The playbook's `package.json` snippet was invalid JSON
@@ -71,7 +71,7 @@ npm pkg set scripts.lighthouse="lhci autorun"
 A change is done when `npm run check` passes locally and the PR's Quality Gate is green:
 
 1. `npm run check` — no `href="#"`, no missing files, no broken anchors, sw.js precache valid.
-2. Visible brand text is **Hybrid Stack** (one word-spaced string; `HybridStack` only in URLs/handles).
+2. Visible brand text is **Hybrid Stacks** (one word-spaced string; `HybridStack` only in URLs/handles).
 3. No `data-pending` / "to be added" placeholders in shipped HTML.
 4. `robots.txt` + `sitemap.xml` still return 200 and list the live URLs.
 5. Any new asset is referenced with a bumped `?v=` query and added to `sw.js` precache if it must work offline.

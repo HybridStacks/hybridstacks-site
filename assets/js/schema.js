@@ -2,7 +2,7 @@
   const data = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "Hybrid Stack",
+    name: "Hybrid Stacks",
     url: "https://hybridstack.dpdns.org/",
     description: "Product engineering studio for web apps, PWAs and desktop tools.",
     email: "hello@hybridstack.dpdns.org",

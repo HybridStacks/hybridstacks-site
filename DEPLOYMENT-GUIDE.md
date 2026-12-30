@@ -1,4 +1,4 @@
-# Hybrid Stack — Deployment Guide
+# Hybrid Stacks — Deployment Guide
 
 Pushing to GitHub, then deploying on Cloudflare Pages, then attaching your domain.
 Each part is independent: **Part A** gets the code online, **Part B** serves it, **Part C** makes it live on your own domain.

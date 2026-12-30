@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Static link / anchor / placeholder gate for the Hybrid Stack site.
+ * Static link / anchor / placeholder gate for the Hybrid Stacks site.
  *
  * Zero dependencies. Runs against the files in this repo, so it works in CI
  * before anything is deployed.

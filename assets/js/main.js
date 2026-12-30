@@ -1,4 +1,4 @@
-/* Hybrid Stack — site interactions */
+/* Hybrid Stacks — site interactions */
 (function () {
   "use strict";
 
@@ -278,7 +278,7 @@
       function mailtoFallback(reason) {
         var subject = "Project enquiry — " + type;
         var body = [
-          "Hi Hybrid Stack,", "", message, "", "---",
+          "Hi Hybrid Stacks,", "", message, "", "---",
           "Name: " + name, "Email: " + email,
           "Project type: " + type, "Rough budget: " + budget,
           "", "(Direct email fallback: " + reason + ")"

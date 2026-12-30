@@ -1,11 +1,11 @@
-# Hybrid Stack — Full Site Context
+# Hybrid Stacks — Full Site Context
 
 > Product engineering studio building web apps, PWAs, and desktop tools.
 > Founded by Tariq Mahmood.
 
 ## Identity
 
-- Name: Hybrid Stack
+- Name: Hybrid Stacks
 - Founder: Tariq Mahmood
 - Website: https://hybridstack.dpdns.org
 - Contact: hello@hybridstack.dpdns.org
@@ -16,7 +16,7 @@
 
 ## About
 
-Hybrid Stack is an independent product engineering studio focused on product thinking, interface craft, backend architecture, and reliable delivery. The studio builds brand websites, web applications, progressive web apps, internal tools, and cross-platform desktop applications.
+Hybrid Stacks is an independent product engineering studio focused on product thinking, interface craft, backend architecture, and reliable delivery. The studio builds brand websites, web applications, progressive web apps, internal tools, and cross-platform desktop applications.
 
 Core stack: TypeScript, React, Next.js, Node.js, Python, PostgreSQL, and Cloudflare Workers.
 
