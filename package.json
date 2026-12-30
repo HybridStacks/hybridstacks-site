@@ -1,5 +1,5 @@
 {
-  "name": "hybridstack-site",
+  "name": "hybridstacks-site",
   "version": "1.0.0",
   "private": true,
   "description": "Hybrid Stacks website - static site served by a Cloudflare Worker with static assets.",

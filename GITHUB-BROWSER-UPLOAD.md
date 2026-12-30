@@ -29,7 +29,7 @@ Sign in as **HybridStacks** (or your own account — but be consistent, because 
 
 | Field | Enter exactly this |
 |---|---|
-| **Repository name** | `hybridstack-site` |
+| **Repository name** | `hybridstacks-site` |
 | **Description** | *Optional — e.g. "Brand site for Hybrid Stacks"* |
 | **Visibility** | **Public** ← required for free Cloudflare Pages |
 | **Add a README file** | **Leave unticked** |
@@ -48,7 +48,7 @@ Find the link near the middle that says:
 
 > **uploading an existing file**
 
-Click it. (Or go directly to `https://github.com/HYBRIDSTACKS/hybridstack-site/upload/main` — replace `HYBRIDSTACKS` with your username.)
+Click it. (Or go directly to `https://github.com/HYBRIDSTACKS/hybridstacks-site/upload/main` — replace `HYBRIDSTACKS` with your username.)
 
 ## Step 4 — Open File Explorer next to your browser
 
@@ -62,7 +62,7 @@ Paste this into the address bar and press Enter:
 
 You'll see a folder named **`github-upload`**.
 
-> ⚠️ Make sure you open **`github-upload`**, not `hybridstack-site`. The `hybridstack-site` folder contains a hidden `.git` directory with your local commit history — uploading it creates confusing nested-repo problems. `github-upload` is the clean copy, built exactly for this.
+> ⚠️ Make sure you open **`github-upload`**, not `hybridstacks-site`. The `hybridstacks-site` folder contains a hidden `.git` directory with your local commit history — uploading it creates confusing nested-repo problems. `github-upload` is the clean copy, built exactly for this.
 
 ## Step 5 — Reveal hidden files first
 

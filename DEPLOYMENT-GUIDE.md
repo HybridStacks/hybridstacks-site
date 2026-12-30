@@ -9,14 +9,14 @@ Each part is independent: **Part A** gets the code online, **Part B** serves it,
 
 | Item | Value |
 |---|---|
-| Site folder | `<project-folder>/hybridstack-site` |
+| Site folder | `<project-folder>/hybridstacks-site` |
 | Domain | `hybridstack.dpdns.org` |
 | Domain DNS | Already on Cloudflare ✅ |
 | GitHub account | `HybridStacks` (from your existing repo) |
 
 **Already done for you:** the folder is a standalone git repo with one commit on the `main` branch, containing all 16 site files plus `.gitignore`, `_headers` and `_redirects`.
 
-> ⚠️ **Important:** your user home folder may itself be a git repository pointed at the old `HybridStack.github.io` repo. Never run `git add .` from your home folder — it would try to commit every dotfile on your machine. Always `cd` into `hybridstack-site` first. The commands below do this for you.
+> ⚠️ **Important:** your user home folder may itself be a git repository pointed at the old `HybridStack.github.io` repo. Never run `git add .` from your home folder — it would try to commit every dotfile on your machine. Always `cd` into `hybridstacks-site` first. The commands below do this for you.
 
 ---
 
@@ -27,7 +27,7 @@ Each part is independent: **Part A** gets the code online, **Part B** serves it,
 Open **Git Bash** (installed with Git) and run:
 
 ```bash
-cd "<project-folder>/hybridstack-site"
+cd "<project-folder>/hybridstacks-site"
 ```
 
 Confirm you're in the right place — this should print the folder path:
@@ -54,7 +54,7 @@ Use the **same email as your GitHub account** so commits are attributed to you.
 **Option A — browser (easier):**
 
 1. Go to <https://github.com/new>
-2. **Repository name:** `hybridstack-site`
+2. **Repository name:** `hybridstacks-site`
 3. **Visibility:** Public *(required for free Cloudflare Pages)*
 4. **Do NOT** check "Add a README", "Add .gitignore", or "Choose a license" — the folder already has files and these would cause a conflict
 5. Click **Create repository**
@@ -62,7 +62,7 @@ Use the **same email as your GitHub account** so commits are attributed to you.
 **Option B — terminal (if `gh` is logged in):**
 
 ```bash
-gh repo create hybridstack-site --public --source=. --remote=origin --push
+gh repo create hybridstacks-site --public --source=. --remote=origin --push
 ```
 
 If that succeeds, **skip to Part B** — A4 and A5 are already done.
@@ -72,7 +72,7 @@ If that succeeds, **skip to Part B** — A4 and A5 are already done.
 Replace `HybridStacks` if your username differs:
 
 ```bash
-git remote add origin https://github.com/HybridStacks/hybridstack-site.git
+git remote add origin https://github.com/HybridStacks/hybridstacks-site.git
 git remote -v
 ```
 
@@ -80,7 +80,7 @@ The second command should show `origin` twice (fetch and push).
 
 > If it says `remote origin already exists`, your folder was previously linked elsewhere. Fix with:
 > ```bash
-> git remote set-url origin https://github.com/HybridStacks/hybridstack-site.git
+> git remote set-url origin https://github.com/HybridStacks/hybridstacks-site.git
 > ```
 
 ## A5. Push
@@ -129,7 +129,7 @@ Keep the existing GitHub Pages site running until Part C is finished. Nothing br
 ## B2. Authorise GitHub and pick the repo
 
 1. Click **Connect GitHub** → a GitHub popup opens
-2. Choose **Only select repositories** → select `hybridstack-site` → **Install & Authorise**
+2. Choose **Only select repositories** → select `hybridstacks-site` → **Install & Authorise**
 3. Back in Cloudflare, the repo appears in the list → select it → **Begin setup**
 
 ## B3. Build settings
@@ -289,11 +289,11 @@ Email Routing only **receives** and forwards. To reply *as* `hello@hybridstack.d
 
 ```bash
 # Go to the site folder (do this first, every session)
-cd "<project-folder>/hybridstack-site"
+cd "<project-folder>/hybridstacks-site"
 
 # One-time setup (already done)
 git init
-git remote add origin https://github.com/HybridStacks/hybridstack-site.git
+git remote add origin https://github.com/HybridStacks/hybridstacks-site.git
 git branch -M main
 
 # Publish a change
